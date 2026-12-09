@@ -33,14 +33,14 @@ const jsonLd = {
 <Page
   title="Journalism & Essays"
   jsonLd={jsonLd}
-  description="Essays on health policy and public life by Adam Langshaw, alongside opinion and sports writing for The Stanford Daily and collective Editorial Board work."
+  description="Opinion and sports writing by Adam Langshaw for The Stanford Daily, alongside collective Editorial Board work."
 >
   <header class="page-head">
     <h1>Journalism &amp; Essays</h1>
     <p class="reading">Adam is Opinions Managing Editor and a member of <em>The Stanford Daily</em> Editorial Board.</p>
   </header>
 
-  <section class="essays rule-top" aria-labelledby="essays">
+  {ESSAYS.length > 0 && <section class="essays rule-top" aria-labelledby="essays">
     <h2 id="essays">Essays</h2>
     {ESSAYS.map((a) => (
       <a class="piece" href={a.url}>
@@ -49,7 +49,7 @@ const jsonLd = {
         <span class="date tabnums">Written <time datetime={a.originalDate}>{a.originalDisplay}</time><br />Published <time datetime={a.date}>{a.display}</time></span>
       </a>
     ))}
-  </section>
+  </section>}
   <h2 class="bylined-heading rule-top">The Stanford Daily</h2>
   <ul class="pieces">
     {
