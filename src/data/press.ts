@@ -11,6 +11,16 @@ export type PressItem = {
 export const PRESS: PressItem[] = [
   {
     outlet: 'Hoover Institution',
+    date: 'Dec 7, 2026',
+    headline:
+      'Hoover Institution congratulates the 2026 winners of its Distinguished Undergraduate Essay Competition',
+    note: 'Coverage of the October 19 award ceremony, including Adam Langshaw’s winning essay on universal healthcare and a photograph of him receiving the award.',
+    url: 'https://www.hoover.org/news/hoover-institution-congratulates-2026-winners-distinguished-undergraduate-essay-competition-0',
+    linkLabel: 'hoover.org',
+    logo: '/img/logo/hooverlogo.svg',
+  },
+  {
+    outlet: 'Hoover Institution',
     date: 'Jul 24, 2026',
     headline:
       'Hoover Institution congratulates the 2026 winners of its Distinguished Undergraduate Essay Competition',
